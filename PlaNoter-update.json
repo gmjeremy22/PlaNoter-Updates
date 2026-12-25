@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "versionCode": 20,
-  "versionName": "0.15.1",
-  "apkUrl": "https://raw.githubusercontent.com/gmjeremy22/PlaNoter-Updates/main/PlaNoter-latest.apk?v=20",
-  "sha256": "2294c335ee79aeb82877509000edc2cd009ed5c32405cf82cf557745e077fd74",
-  "sizeBytes": 2009437,
-  "notes": "Claude의 최종 디자인 보완을 반영했습니다. 작은 상태·마감 글씨와 선택 버튼은 또렷하게, 회색 보조 설명은 가볍게 구분해 나눔스퀘어라운드의 읽기 흐름을 다듬었습니다.\n캘린더 상단에서 숨긴 일정 제목 수와 묶음 수를 확인할 수 있습니다. 표시 설정에는 둥근 체크 표시와 상태 꼬리표, 따로 보기·묶기·숨기기 버튼을 추가했습니다. 여러 제목을 검색·선택한 뒤 미리보기에서 적용할 수 있습니다.\n큰 글꼴에서도 설정 버튼이 세로로 펼쳐지고 긴 묶음 이름이 제목을 밀어내지 않도록 보완했습니다. 일정 원본, 오늘·시계·알림·공유 링크, 빠른 입력과 목표·보상 기능은 유지합니다. 앱 삭제나 데이터 초기화 없이 업데이트하세요.\n"
+  "versionCode": 21,
+  "versionName": "0.16.0",
+  "apkUrl": "https://raw.githubusercontent.com/gmjeremy22/PlaNoter-Updates/main/PlaNoter-latest.apk?v=21",
+  "sha256": "aeeafefe5a85c3b20b6b88e00c01f2d39b8db61b31267c788be35a7eff6c3a6c",
+  "sizeBytes": 2802041,
+  "notes": "오늘 화면에서 미루던 일을 골라 시작 시각을 정해 보세요. 약속한 시각에 알림을 받고 2분만 집중해 볼 수 있어요. 앱 지킴이와 집중 중 방해 금지는 필요할 때 직접 켜세요.\n‘오늘의 기억’에 글과 손글씨, 사진을 남기고 캘린더에서 다시 펼쳐 보세요. 일기는 시작 기능을 켜지 않아도 쓸 수 있어요. 일반 백업에는 일기가 포함되지 않아요. 휴대폰을 바꿀 때는 ‘오늘의 기억’에서 ‘파일로 내보내기’를 이용하세요.\nLINE Seed 글꼴과 새 화면 구성을 적용했어요. 일정 숨기기와 묶기, 빠른 입력, 시계, 목표와 보상은 그대로 이어집니다. 기존 앱을 지우지 말고 업데이트하세요.\n"
 }
