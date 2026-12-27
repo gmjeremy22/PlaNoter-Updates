@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "versionCode": 23,
-  "versionName": "0.18.0",
-  "apkUrl": "https://raw.githubusercontent.com/gmjeremy22/PlaNoter-Updates/main/PlaNoter-latest.apk?v=23",
-  "sha256": "a498b2a99f8e0941b99d2c5f19b8570f7547c41eab854105d8293980b3d244a1",
-  "sizeBytes": 3790268,
-  "notes": "할 일이나 목표를 체크하거나 2분만 시작하면 불꽃에 연속 기록이 쌓여요.\n‘전체’ 탭에 메모와 설정 등 자주 찾는 기능을 모았어요. 어느 탭에서든 + 버튼으로 같은 적기 창을 열 수 있어요.\n유리판 너머로 하늘이 더 잘 보이고 낮에는 글자가 더 진해졌어요.\n잎과 보상권, 목표 색을 고르던 보상 화면은 없앴어요. 기존 보상 기록은 그대로 남아 있어요.\n"
+  "versionCode": 24,
+  "versionName": "0.19.0",
+  "apkUrl": "https://raw.githubusercontent.com/gmjeremy22/PlaNoter-Updates/main/PlaNoter-latest.apk?v=24",
+  "sha256": "905d784f23147953e1b3be1ef16acb80d49167174db0f711e41b28dd967e6ce8",
+  "sizeBytes": 3623024,
+  "notes": "시간에 따라 빛이 바뀌는 하늘 아래, 오늘의 시각과 다음 일정을 한눈에 볼 수 있어요.\n캘린더와 할 일의 자주 쓰는 메뉴를 오른쪽 위 ‘···’에 모았어요. 목표와 메모를 누르면 아래에서 메뉴가 열리고 메모도 고칠 수 있어요.\n오늘 화면에는 지난 기억이 보이지 않아요. 저녁 6시부터 새벽 4시까지 아직 기록하지 않았을 때만 ‘오늘의 기억 적기’가 나타나요.\n다른 앱에 다녀온 뒤 목표를 고치거나 기록할 때 변경 내용이 저장되지 않던 문제를 고쳤어요.\n"
 }
