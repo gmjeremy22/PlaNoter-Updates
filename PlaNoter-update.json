@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "versionCode": 24,
-  "versionName": "0.19.0",
-  "apkUrl": "https://raw.githubusercontent.com/gmjeremy22/PlaNoter-Updates/main/PlaNoter-latest.apk?v=24",
-  "sha256": "905d784f23147953e1b3be1ef16acb80d49167174db0f711e41b28dd967e6ce8",
-  "sizeBytes": 3623024,
-  "notes": "시간에 따라 빛이 바뀌는 하늘 아래, 오늘의 시각과 다음 일정을 한눈에 볼 수 있어요.\n캘린더와 할 일의 자주 쓰는 메뉴를 오른쪽 위 ‘···’에 모았어요. 목표와 메모를 누르면 아래에서 메뉴가 열리고 메모도 고칠 수 있어요.\n오늘 화면에는 지난 기억이 보이지 않아요. 저녁 6시부터 새벽 4시까지 아직 기록하지 않았을 때만 ‘오늘의 기억 적기’가 나타나요.\n다른 앱에 다녀온 뒤 목표를 고치거나 기록할 때 변경 내용이 저장되지 않던 문제를 고쳤어요.\n"
+  "versionCode": 25,
+  "versionName": "0.20.0",
+  "apkUrl": "https://raw.githubusercontent.com/gmjeremy22/PlaNoter-Updates/main/PlaNoter-latest.apk?v=25",
+  "sha256": "c8ca16409e5f6edcdf32219be92639a4dc9d1596c6915e390378e2c5fd92709f",
+  "sizeBytes": 3666940,
+  "notes": "오늘 할 일과 다음 일정을 잠금화면과 홈 화면에서 확인할 수 있어요. 전체 → 위젯 꾸미기에서 다섯 가지 구성과 글꼴, 색상, 투명도를 고르고 원하는 칸을 옮겨 보세요. 제목은 직접 켤 때만 표시돼요.\n전체 → 날씨와 하늘에서 현재 위치를 한 번 확인하거나 도시를 골라 하늘과 기온을 연동할 수 있어요. 일정 목록 아래에도 하늘이 은은하게 이어져요.\n월간 달력에 일정 이름과 여러 날을 잇는 색 막대가 기본으로 보여요. 날짜를 누르면 전체 목록을 확인할 수 있어요.\n"
 }
